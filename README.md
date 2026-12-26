@@ -4,7 +4,7 @@ A Mac app for trying out **[tiny-voca](https://github.com/n4ze3m/tiny-voca)**, a
 
 Type or paste text of any length, pick one or several voices, and listen. Everything runs locally: no account, no cloud service, and your text never leaves the Mac.
 
-<!-- screenshot: ![TinyVoca's window, with its voice list, text box and sliders](screenshot.png) -->
+![TinyVoca's window, with its text box, voice list and sliders](screenshot.png)
 
 **[Download TinyVoca](https://github.com/spurious-cox/tinyvoca/releases/latest)** (signed and notarized), or install with Homebrew:
 
