@@ -4,15 +4,15 @@ A Mac app for trying out **[tiny-voca](https://github.com/n4ze3m/tiny-voca)**, a
 
 Type or paste text of any length, pick one or several voices, and listen. Everything runs locally: no account, no cloud service, and your text never leaves the Mac.
 
-## About tiny-voca
+<!-- screenshot: ![TinyVoca's window, with its voice list, text box and sliders](screenshot.png) -->
 
-tiny-voca is the work of Muhammed Nazeem ([n4ze3m](https://github.com/n4ze3m)): a 4.5-million-parameter English model with two American voices (F2, female, and M2, male) that is fast enough to run on a laptop CPU. TinyVoca is only a front end for it. The model, its code and its documentation live here:
+**[Download TinyVoca](https://github.com/spurious-cox/tinyvoca/releases/latest)** (signed and notarized), or install with Homebrew:
 
-- **Code and documentation:** <https://github.com/n4ze3m/tiny-voca>
-- **Model weights (Hugging Face):** <https://huggingface.co/n4ze3m/tiny-voca>
-- **Dataset:** <https://huggingface.co/datasets/n4ze3m/tiny-voca>
-- **Web demo (runs in your browser):** <https://tiny-voca.n4ze3m.com>
-- **Phonemizer it uses (dizione):** <https://github.com/n4ze3m/dizione>
+```bash
+brew install --cask spurious-cox/tap/tinyvoca
+```
+
+Needs an Apple silicon Mac, macOS 12 or later and Python 3.10 or newer. The [first launch](#first-launch) downloads what it needs.
 
 ## What TinyVoca does
 
@@ -33,6 +33,16 @@ TinyVoca covers tiny-voca's speaking side: both voices, speed, pitch shift, pitc
 - Click a voice to select it. **⌘-click** adds a voice to the selection or removes it. The numbers show the order Compare will use. Speak and Speak live use the first voice you selected.
 - **⌥-click (Option)** grays a voice out so it can't be used, or brings it back.
 - **Voice sets…** loads categories of system voices into the list, with check marks: English (US), UK, Australia, Ireland, India and South Africa, plus novelty voices, classic robotic voices and character voices. Changes show in the list at once.
+
+## About tiny-voca
+
+tiny-voca is the work of Muhammed Nazeem ([n4ze3m](https://github.com/n4ze3m)): a 4.5-million-parameter English model with two American voices (F2, female, and M2, male) that is fast enough to run on a laptop CPU. TinyVoca is only a front end for it. The model, its code and its documentation live here:
+
+- **Code and documentation:** <https://github.com/n4ze3m/tiny-voca>
+- **Model weights (Hugging Face):** <https://huggingface.co/n4ze3m/tiny-voca>
+- **Dataset:** <https://huggingface.co/datasets/n4ze3m/tiny-voca>
+- **Web demo (runs in your browser):** <https://tiny-voca.n4ze3m.com>
+- **Phonemizer it uses (dizione):** <https://github.com/n4ze3m/dizione>
 
 ## Requirements
 
