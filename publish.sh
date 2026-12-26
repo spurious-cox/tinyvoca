@@ -1,5 +1,6 @@
 #!/bin/zsh
-# Notarize and staple dist/TinyVoca.app, wrap it in a notarized DMG, and write/refresh the Homebrew cask.
+# Notarize and staple dist/TinyVoca.app, wrap it in a notarized DMG, write/refresh the Homebrew cask,
+# and put the version in the README title (commit and push that with the release).
 # Run ./build.sh first. Then create the GitHub release (the last line printed shows the command).
 #
 # Notarization credentials come from a keychain profile created once:
@@ -102,6 +103,10 @@ end
 EOF
 fi
 print "    $CASK -> $VERSION"
+
+print "==> the README title"
+/usr/bin/sed -i "" -e "1s/^# $NAME.*/# $NAME $VERSION/" README.md
+print "    $(head -1 README.md)"
 
 print "==> results"
 print "    dmg:     $DMG ($(du -h "$DMG" | cut -f1))"
