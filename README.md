@@ -1,4 +1,4 @@
-# TinyVoca
+# TinyVoca 1.1.1
 
 A Mac app for trying out **[tiny-voca](https://github.com/n4ze3m/tiny-voca)**, a very small text-to-speech model that runs on your own computer, and for comparing it with the voices built into macOS.
 
